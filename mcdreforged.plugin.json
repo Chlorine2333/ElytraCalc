@@ -1,0 +1,15 @@
+{
+  "id": "elytra_calc",
+  "version": "1.0.0",
+  "name": "Elytra Calc",
+  "description": {
+    "zh_cn": "一个用于计算鞘翅平飞到达某个坐标需要从出发点上升多少格的插件。",
+    "en_us": "A plugin for calculating how many blocks need to be ascended from the starting point when gliding horizontally with elytra to reach a specific coordinate."
+  },
+  "author": "Chlorine2333",
+  "dependencies": {
+    "mcdreforged": ">=1.0.0",
+    "minecraft_data_api": "*"
+  },
+  "archive_name": "elytra_calc"
+}
